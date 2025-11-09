@@ -1,0 +1,48 @@
+# ───────── .NET / ASP.NET Core ─────────
+bin/
+obj/
+*.user
+*.suo
+.vs/
+artifacts/
+publish/
+*.log
+
+# Simbols/temps
+*.cache
+*.ilk
+*.ipch
+*.pch
+
+# VS Code / Rider
+.vscode/
+.idea/
+*.sln.iml
+
+# ReSharper / DotSettings de usuario
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Perfiles de publicación de usuario
+**/*.pubxml.user
+**/Properties/PublishProfiles/*.*.pubxml.user
+
+# Base de datos local (por si aparece en el repo)
+*.mdf
+*.ldf
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+
+# ───────── Config locales / secretos ─────────
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# (Deja appsettings.json trackeado, pero sin claves reales)
+
+# ───────── Subidas ─────────
+wwwroot/uploads/
+!wwwroot/uploads/.gitkeep
